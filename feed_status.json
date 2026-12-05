@@ -1,10 +1,10 @@
 {
-  "updated_at_madrid": "05/12/2026 09:43",
+  "updated_at_madrid": "05/12/2026 18:41",
   "feed_url": "https://josemiguelotaduy-ctrl.github.io/nahia-operations/chatgpt_products.csv",
   "active_products": 267,
   "total_variants": 279,
-  "in_stock": 268,
-  "out_of_stock": 11,
+  "in_stock": 269,
+  "out_of_stock": 10,
   "brands": [
     {
       "brand": "Costa Nova",
@@ -21,8 +21,8 @@
     {
       "brand": "Manucurist",
       "variants": 28,
-      "in_stock": 26,
-      "out_of_stock": 2
+      "in_stock": 27,
+      "out_of_stock": 1
     },
     {
       "brand": "Côté Table",
