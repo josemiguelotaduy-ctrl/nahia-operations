@@ -1,9 +1,9 @@
 {
-  "updated_at_madrid": "07/12/2026 15:50",
+  "updated_at_madrid": "08/12/2026 04:57",
   "feed_url": "https://josemiguelotaduy-ctrl.github.io/nahia-operations/chatgpt_products.csv",
-  "active_products": 267,
-  "total_variants": 279,
-  "in_stock": 267,
+  "active_products": 268,
+  "total_variants": 280,
+  "in_stock": 268,
   "out_of_stock": 12,
   "brands": [
     {
@@ -121,16 +121,16 @@
       "out_of_stock": 0
     },
     {
+      "brand": "Vendome Press",
+      "variants": 3,
+      "in_stock": 1,
+      "out_of_stock": 2
+    },
+    {
       "brand": "Marshall",
       "variants": 2,
       "in_stock": 2,
       "out_of_stock": 0
-    },
-    {
-      "brand": "Vendome Press",
-      "variants": 2,
-      "in_stock": 0,
-      "out_of_stock": 2
     },
     {
       "brand": "John Derian",
