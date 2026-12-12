@@ -1,10 +1,10 @@
 {
-  "updated_at_madrid": "12/12/2026 05:59",
+  "updated_at_madrid": "12/12/2026 21:31",
   "feed_url": "https://josemiguelotaduy-ctrl.github.io/nahia-operations/chatgpt_products.csv",
   "active_products": 269,
   "total_variants": 281,
-  "in_stock": 268,
-  "out_of_stock": 13,
+  "in_stock": 269,
+  "out_of_stock": 12,
   "brands": [
     {
       "brand": "Costa Nova",
@@ -51,8 +51,8 @@
     {
       "brand": "Livlig",
       "variants": 13,
-      "in_stock": 11,
-      "out_of_stock": 2
+      "in_stock": 12,
+      "out_of_stock": 1
     },
     {
       "brand": "Plint",
