@@ -1,10 +1,10 @@
 {
-  "updated_at_madrid": "17/12/2026 22:44",
+  "updated_at_madrid": "18/12/2026 02:11",
   "feed_url": "https://josemiguelotaduy-ctrl.github.io/nahia-operations/chatgpt_products.csv",
   "active_products": 269,
   "total_variants": 281,
-  "in_stock": 267,
-  "out_of_stock": 14,
+  "in_stock": 268,
+  "out_of_stock": 13,
   "brands": [
     {
       "brand": "Costa Nova",
@@ -27,8 +27,8 @@
     {
       "brand": "Côté Table",
       "variants": 25,
-      "in_stock": 23,
-      "out_of_stock": 2
+      "in_stock": 24,
+      "out_of_stock": 1
     },
     {
       "brand": "Sabre Paris",
