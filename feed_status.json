@@ -1,9 +1,9 @@
 {
-  "updated_at_madrid": "18/12/2026 08:40",
+  "updated_at_madrid": "18/12/2026 15:37",
   "feed_url": "https://josemiguelotaduy-ctrl.github.io/nahia-operations/chatgpt_products.csv",
-  "active_products": 269,
-  "total_variants": 281,
-  "in_stock": 268,
+  "active_products": 276,
+  "total_variants": 288,
+  "in_stock": 275,
   "out_of_stock": 13,
   "brands": [
     {
@@ -19,15 +19,15 @@
       "out_of_stock": 0
     },
     {
-      "brand": "Manucurist",
-      "variants": 28,
-      "in_stock": 27,
+      "brand": "Côté Table",
+      "variants": 31,
+      "in_stock": 30,
       "out_of_stock": 1
     },
     {
-      "brand": "Côté Table",
-      "variants": 25,
-      "in_stock": 24,
+      "brand": "Manucurist",
+      "variants": 28,
+      "in_stock": 27,
       "out_of_stock": 1
     },
     {
@@ -97,6 +97,12 @@
       "out_of_stock": 1
     },
     {
+      "brand": "Home Healthy Home",
+      "variants": 7,
+      "in_stock": 6,
+      "out_of_stock": 1
+    },
+    {
       "brand": "Steamery",
       "variants": 6,
       "in_stock": 6,
@@ -107,12 +113,6 @@
       "variants": 6,
       "in_stock": 6,
       "out_of_stock": 0
-    },
-    {
-      "brand": "Home Healthy Home",
-      "variants": 6,
-      "in_stock": 5,
-      "out_of_stock": 1
     },
     {
       "brand": "TASCHEN",
