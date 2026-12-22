@@ -1,9 +1,9 @@
 {
-  "updated_at_madrid": "21/12/2026 19:33",
+  "updated_at_madrid": "22/12/2026 02:10",
   "feed_url": "https://josemiguelotaduy-ctrl.github.io/nahia-operations/chatgpt_products.csv",
-  "active_products": 276,
-  "total_variants": 288,
-  "in_stock": 273,
+  "active_products": 277,
+  "total_variants": 289,
+  "in_stock": 274,
   "out_of_stock": 15,
   "brands": [
     {
@@ -13,16 +13,16 @@
       "out_of_stock": 0
     },
     {
+      "brand": "Côté Table",
+      "variants": 32,
+      "in_stock": 31,
+      "out_of_stock": 1
+    },
+    {
       "brand": "Maileg",
       "variants": 31,
       "in_stock": 31,
       "out_of_stock": 0
-    },
-    {
-      "brand": "Côté Table",
-      "variants": 31,
-      "in_stock": 30,
-      "out_of_stock": 1
     },
     {
       "brand": "Manucurist",
