@@ -1,10 +1,10 @@
 {
-  "updated_at_madrid": "23/12/2026 02:56",
+  "updated_at_madrid": "23/12/2026 09:19",
   "feed_url": "https://josemiguelotaduy-ctrl.github.io/nahia-operations/chatgpt_products.csv",
   "active_products": 277,
   "total_variants": 289,
-  "in_stock": 275,
-  "out_of_stock": 14,
+  "in_stock": 274,
+  "out_of_stock": 15,
   "brands": [
     {
       "brand": "Costa Nova",
@@ -165,8 +165,8 @@
     {
       "brand": "Chronicle Books",
       "variants": 1,
-      "in_stock": 1,
-      "out_of_stock": 0
+      "in_stock": 0,
+      "out_of_stock": 1
     },
     {
       "brand": "Galison",
